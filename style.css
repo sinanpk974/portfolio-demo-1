@@ -1,0 +1,13 @@
+
+.form-control:focus {
+         border-color: var(--bs-secondary);   /* changes border color */
+         box-shadow: 0 0 0 0.2rem rgba(var(--bs-secondary-rgb), 0.25); /* adds soft glow */
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
